@@ -10,4 +10,5 @@
 - Lors de la sélection d'une review d'un tournoi, aller vers une page dédié, possédant le chat avec l'ia à droite
 - Ajouter une timeline comme wina replay pour les actions
     - utilisation d'une libraire de composant
-- 
+- Afficher le nb total de main et celle en cours
+- Permettre entre les mains + naviagtion rapides entre les coups jugés plus intéressant par le LLM
