@@ -12,3 +12,5 @@
     - utilisation d'une libraire de composant
 - Afficher le nb total de main et celle en cours
 - Permettre entre les mains + naviagtion rapides entre les coups jugés plus intéressant par le LLM
+- ajouter dans les explications du LLM, les mots clés en surligné d'une autre couleur permettant d'avoir des infos bulle expliquant ce qu'indique ce terme (3bet, etc.)
+- 
